@@ -1,4 +1,4 @@
-# ## **Our Manifesto: Rewriting the Rules of Creation**
+# **Our Manifesto: Rewriting the Rules of Creation**
 FAIR3 envisions a world where innovators thrive without giant monopolies blocking their path. Born from the belief that true innovation shouldn't perish due to unfairness, FAIR3 is a movement—not merely a project—creating a protective shield for creators who challenge the status quo, such as Wang Xin (QVOD) and Shawn Fanning (Napster).
 ﻿
 ***
